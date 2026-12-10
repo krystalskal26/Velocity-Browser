@@ -1,4 +1,4 @@
-# Velocity Browser
+# Velocity Browser On Rust
 
 Velocity is a Windows-first browser shell written in Rust. It uses Microsoft Edge WebView2 as the browser engine, which provides a maintained Chromium implementation with JavaScript, WebAssembly, WebGL, site isolation, and the WebView2 security boundary. Rust owns the application shell, tab/session state, navigation policy, cache policy, ad blocking, and lifecycle management.
 
