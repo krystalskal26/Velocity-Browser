@@ -1,0 +1,9 @@
+[package]
+name = "browser-cache"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+lru = "0.19"
+parking_lot.workspace = true

@@ -1,0 +1,9 @@
+[package]
+name = "browser-memory"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+browser-core = { path = "../browser-core" }
+parking_lot.workspace = true
